@@ -13,6 +13,7 @@ I've spent about 7 years building WordPress websites for businesses in the UK, U
 
 ## 📂 Projects on GitHub
 
+- [**free-business-website-templates**](https://github.com/sukumarwp/free-business-website-templates) — 14 free, responsive multi-page HTML/CSS website templates for small businesses (dental, vets, solicitors, trades, salons and more). Contributions welcome!
 - [**gallery-flow-wp**](https://github.com/sukumarwp/gallery-flow-wp) — gallery and album manager UI (React + TypeScript) for a WordPress gallery plugin with shortcode embedding
 - [**my-html-website**](https://github.com/sukumarwp/my-html-website) — responsive agency landing page in plain HTML, CSS and JavaScript
 
